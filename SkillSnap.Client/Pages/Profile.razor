@@ -1,0 +1,12 @@
+﻿@using SkillSnap.Client.Shared
+@using SkillSnap.Data.Model
+<ProfileCard Name="@user.Name" Bio="@user.Bio" ImageUrl="@user.ImageUrl" />
+
+@code {
+    private PortfolioUser user = new()
+        {
+            Name = "James Zacka",
+            Bio = "Full-stack developer passionate learning new tech.",
+        ImageUrl = "https://media.licdn.com/dms/image/v2/D4E03AQFTlEtVZZAnWQ/profile-displayphoto-shrink_800_800/profile-displayphoto-shrink_800_800/0/1715364236308?e=1782950400&v=beta&t=bs6ZSbHF16ZPT_S2GguWn90OzchfpDALIfNSN48M2Os"
+        };
+}

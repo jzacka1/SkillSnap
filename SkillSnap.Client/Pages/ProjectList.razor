@@ -1,0 +1,28 @@
+﻿@using SkillSnap.Client.Services
+@using SkillSnap.Data.Model
+@inject ProjectService ProjectService
+
+<h3>My Projects</h3>
+
+<ul>
+    @if (projects == null)
+    {
+        <li>Loading...</li>
+    }
+    else
+    {
+        foreach (var project in projects)
+        {
+            <li>@project.Title - @project.Description</li>
+        }
+    }
+</ul>
+
+@code {
+    private List<Project> projects;
+
+    protected override async Task OnInitializedAsync()
+    {
+        projects = await ProjectService.GetProjectAsync();
+    }
+}

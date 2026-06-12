@@ -1,0 +1,6 @@
+@SkillSnap.API_HostAddress = http://localhost:5155
+
+GET {{SkillSnap.API_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="SkillSnap.API/SkillSnap.API.csproj" />
+  <Project Path="SkillSnap.Client/SkillSnap.Client.csproj" />
+  <Project Path="SkillSnap.Shared/SkillSnap.Data.csproj" />
+  <Project Path="SkillSnap/SkillSnap.Server.csproj" />
+</Solution>
